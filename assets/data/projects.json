@@ -542,6 +542,348 @@
     "website": "assets/media/works/namaq-oud.mp4"
   },
   {
+    "id": "majdaloud",
+    "name": "مجد العود",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم سيليا",
+    "description": "متجر عود طبيعي ومحسن ومنتجات خشب العود، بواجهة فخمة تبرز المنتجات.",
+    "image": "assets/media/works/majdaloud.webp",
+    "website": "https://majdaloud.com/"
+  },
+  {
+    "id": "ramamodern",
+    "name": "راما مودرن Rama Modern",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر منتجات غذائية وتجميل للهايبرماركت، بأقسام مرتبة وتسوق سهل.",
+    "image": "assets/media/works/ramamodern.webp",
+    "website": "https://salla.sa/ramamodern"
+  },
+  {
+    "id": "qemetelnahr",
+    "name": "قمة النهر",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر مواد بناء وأدوات تشطيب، بأقسام واضحة توصل العميل لطلبه بسرعة.",
+    "image": "assets/media/works/qemetelnahr.webp",
+    "website": "https://qemetelnahr.com/"
+  },
+  {
+    "id": "jabr-oud",
+    "name": "جبر للعود",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر عود فاخر بأسعار مناسبة، بتصميم هادي يبرز المنتجات.",
+    "image": "assets/media/works/jabr-oud.webp",
+    "website": "https://salla.sa/jabr.for.oud"
+  },
+  {
+    "id": "misbah-almalqa",
+    "name": "مسباح الملقا",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر مسابيح فاخرة من أجود الخامات، بواجهة راقية تليق بالمنتج.",
+    "image": "assets/media/works/misbah-almalqa.webp",
+    "website": "https://misbah-almalqa.com"
+  },
+  {
+    "id": "ajwa-wabar",
+    "name": "عجوة وبر",
+    "category": "تصميم المتاجر",
+    "subCategory": "متجر زد",
+    "description": "متجر تمور فاخرة وبر القصيم العضوي، بهوية سعودية أصيلة.",
+    "image": "assets/media/works/ajwa-wabar.webp",
+    "website": "https://ajwhwbr.zid.store"
+  },
+  {
+    "id": "sajh",
+    "name": "سجح للعود",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر عود طبيعي ومحسن للمجالس والمناسبات، بواجهة فخمة.",
+    "image": "assets/media/works/sajh.webp",
+    "website": "https://salla.sa/sajh-oud"
+  },
+  {
+    "id": "sana3",
+    "name": "سنع",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم سيليا",
+    "description": "متجر أفكار ذكية للبيت والمكتب والتنظيم، بأقسام مرتبة وصور جذابة.",
+    "image": "assets/media/works/sana3.webp",
+    "website": "https://alsn3.com/"
+  },
+  {
+    "id": "alsayedah",
+    "name": "السيدة سويت",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر حلويات ومعجنات بخيارات خالية من الجلوتين، بتصميم شهي ومرتب.",
+    "image": "assets/media/works/alsayedah.webp",
+    "website": "https://salla.sa/Alsayedah-sweet"
+  },
+  {
+    "id": "anfas-oud",
+    "name": "أنفاس العود",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم سيليا",
+    "description": "متجر عود ومعطرات مفارش فاخرة، بعروض واضحة تشجع على الطلب.",
+    "image": "assets/media/works/anfas-oud.webp",
+    "website": "https://anfasqissa.com/"
+  },
+  {
+    "id": "taj",
+    "name": "تاج",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم سيليا",
+    "description": "متجر هدايا وتوزيعات مناسبات، بوكسات أعراس وتخرج بتصاميم راقية.",
+    "image": "assets/media/works/taj.webp",
+    "website": "https://onlinetaj.com/"
+  },
+  {
+    "id": "kholasat",
+    "name": "خلاصة الموسم",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم سيليا",
+    "description": "متجر منتجات عناية طبيعية للشعر والبشرة، بهوية خضراء هادية.",
+    "image": "assets/media/works/kholasat.webp",
+    "website": "https://kholasah.online/"
+  },
+  {
+    "id": "sarah-oud",
+    "name": "السارة للعود",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد و CSS",
+    "description": "متجر عود وبخور ومباخر، بتصميم أنيق وتجربة تسوق مرتبة.",
+    "image": "assets/media/works/sarah-oud.webp",
+    "website": "https://alsarah-oud.com/"
+  },
+  {
+    "id": "wm-rift",
+    "name": "WM RIFT",
+    "category": "تصميم المتاجر",
+    "subCategory": "متجر زد",
+    "description": "متجر اشتراكات رقمية ومنتجات تقنية، بتسليم فوري وواجهة عصرية.",
+    "image": "assets/media/works/wm-rift.webp",
+    "website": "https://wmrift.zid.store/"
+  },
+  {
+    "id": "monay",
+    "name": "موناي MONAY",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم سيليا",
+    "description": "علامة عطور سعودية فاخرة، عطور ومسك وزيوت عطرية بواجهة راقية.",
+    "image": "assets/media/works/monay.webp",
+    "website": "https://salla.sa/monay-monay"
+  },
+  {
+    "id": "matech-orbit",
+    "name": "MA TECH ORBIT",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد و CSS",
+    "description": "متجر منتجات تقنية وإكسسوارات ذكية، بتصميم عصري.",
+    "image": "assets/media/works/matech-orbit.webp",
+    "website": "https://salla.sa/matech-orbit"
+  },
+  {
+    "id": "mahwaj",
+    "name": "قهوة محوج",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم سيليا",
+    "description": "متجر قهوة عربية شقراء جاهزة للتحضير، بهوية سعودية دافية.",
+    "image": "assets/media/works/mahwaj.webp",
+    "website": "https://mahwaj.com/"
+  },
+  {
+    "id": "avro-care",
+    "name": "AVRO CARE",
+    "category": "تصميم المتاجر",
+    "subCategory": "متجر منتج واحد",
+    "description": "متجر منتج واحد للعناية بالبشرة، بصفحة تشرح المنتج وتقنع العميل.",
+    "image": "assets/media/works/avro-care.webp",
+    "website": "https://salla.sa/avro-care"
+  },
+  {
+    "id": "crafty",
+    "name": "كرافتي Crafty",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد و CSS",
+    "description": "متجر إطارات لوحات سيارات أكريليك بقص ليزر، بتصميم يوضح المنتج وألوانه.",
+    "image": "assets/media/works/crafty.webp",
+    "website": "https://craftysa.com/"
+  },
+  {
+    "id": "homemade",
+    "name": "Homemade جرانولا",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر جرانولا صحية ومقرمشة، بتصميم شهي يفتح النفس.",
+    "image": "assets/media/works/homemade.webp",
+    "website": "https://salla.sa/homemadegranola"
+  },
+  {
+    "id": "saham",
+    "name": "سهم SAHM",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر أقلام وسبح وأمشاط فاخرة، بتصميم أنيق يبرز التفاصيل.",
+    "image": "assets/media/works/saham.webp",
+    "website": "https://salla.sa/saham2030"
+  },
+  {
+    "id": "rm-beauty",
+    "name": "R Secret Beauty",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر زيوت شعر وكريمات بشرة ومقشرات للجسم، بواجهة ناعمة.",
+    "image": "assets/media/works/rm-beauty.webp",
+    "website": "https://salla.sa/r-secret-beauty"
+  },
+  {
+    "id": "roast",
+    "name": "ROAST",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر جرانولا وحليب محموس بنكهات مبتكرة، بهوية مرحة.",
+    "image": "assets/media/works/roast.webp",
+    "website": "https://salla.sa/Roaststoree"
+  },
+  {
+    "id": "athar",
+    "name": "آثر للعناية الطبيعية",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر زيوت وأملاح وخلطات طبيعية، بلمسة مستوحاة من التراث.",
+    "image": "assets/media/works/athar.webp",
+    "website": "https://atharr-sa.com"
+  },
+  {
+    "id": "bs",
+    "name": "BS للعود",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر عود مروكي وكلمنتان ودهن عود ومسك، بواجهة فخمة.",
+    "image": "assets/media/works/bs.webp",
+    "website": "https://mybs-sa.com"
+  },
+  {
+    "id": "alsaleheen",
+    "name": "جمعية الصالحين",
+    "category": "تصميم المتاجر",
+    "subCategory": "موقع جمعية",
+    "description": "موقع جمعية خيرية لإكرام الموتى، يسهل التبرع والمساهمة في أعمال الخير.",
+    "image": "assets/media/works/alsaleheen.webp",
+    "website": "https://salla.sa/alsaleheen"
+  },
+  {
+    "id": "dalaa-nafsak",
+    "name": "دلع نفسك",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر منتجات عناية وإكسسوارات وإلكترونيات ومستلزمات منزل في مكان واحد.",
+    "image": "assets/media/works/dalaa-nafsak.webp",
+    "website": "https://salla.sa/Dleea"
+  },
+  {
+    "id": "rawnaq-print",
+    "name": "رونق الإبداع للطباعة",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر طباعة وتصاميم بجميع أنواعها، بأقسام واضحة.",
+    "image": "assets/media/works/rawnaq-print.webp",
+    "website": "https://rwnqalbdaa.com/"
+  },
+  {
+    "id": "lamsat-ibdaa",
+    "name": "لمسة الإبداع",
+    "category": "تصميم المتاجر",
+    "subCategory": "متجر زد",
+    "description": "متجر مفروشات وستائر وديكور منزلي، بصور فخمة.",
+    "image": "assets/media/works/lamsat-ibdaa.webp",
+    "website": "https://lmshalabdaa.zid.store/"
+  },
+  {
+    "id": "shioma",
+    "name": "شيومة عناية",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر خلطات طبيعية للبشرة والشعر، بتصميم ناعم يبني الثقة.",
+    "image": "assets/media/works/shioma.webp",
+    "website": "https://shiomacare.com/ar"
+  },
+  {
+    "id": "abaq-munira",
+    "name": "عبق منيرة للبخور",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر بخور وعود ومباخر فاخرة، بواجهة أنيقة.",
+    "image": "assets/media/works/abaq-munira.webp",
+    "website": "https://abaq-munira.com"
+  },
+  {
+    "id": "oud-almaha",
+    "name": "عود المها",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر عود وعطور فاخرة، بهوية مميزة.",
+    "image": "assets/media/works/oud-almaha.webp",
+    "website": "https://salla.sa/OudAlMaha-2030"
+  },
+  {
+    "id": "baylasan",
+    "name": "مناديل بيلسان",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد و CSS",
+    "description": "متجر مناديل وجه ثلاثية الطبقات، بتصميم نظيف يبرز نعومة المنتج.",
+    "image": "assets/media/works/baylasan.webp",
+    "website": "https://tissuess.com/"
+  },
+  {
+    "id": "mawqed",
+    "name": "موقد",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم رائد",
+    "description": "متجر أطباق ونكهات أصيلة، بتصميم شهي.",
+    "image": "assets/media/works/mawqed.webp",
+    "website": "https://salla.sa/maeqwd"
+  },
+  {
+    "id": "wargear",
+    "name": "WARGEAR",
+    "category": "تصميم المتاجر",
+    "subCategory": "ثيم سيليا",
+    "description": "متجر تجهيزات تكتيكية ومستلزمات رماية ورحلات من علامات عالمية.",
+    "image": "assets/media/works/wargear.webp",
+    "website": "https://wargear.sa/"
+  },
+  {
+    "id": "madi-lp",
+    "name": "ماضي الطيب",
+    "category": "تصميم المتاجر",
+    "subCategory": "صفحة هبوط",
+    "description": "صفحة هبوط لعرض بكج عود مروكي، تقنع العميل وتوصله للطلب بسرعة.",
+    "image": "assets/media/works/madi-lp.webp",
+    "website": "https://madyalteb.com/ar/pages/lp1304367330/96097095"
+  },
+  {
+    "id": "sewakna-lp1",
+    "name": "سواكنا - بكج التوفير",
+    "category": "تصميم المتاجر",
+    "subCategory": "صفحة هبوط",
+    "description": "صفحة هبوط لبكج مساويك ومنتجات عناية بالأسنان، بعرض واضح وزر شراء بارز.",
+    "image": "assets/media/works/sewakna-lp1.webp",
+    "website": "https://sewakna.com/pages/lp1304367330/362985388"
+  },
+  {
+    "id": "sewakna-lp2",
+    "name": "سواكنا - قلم السواك",
+    "category": "تصميم المتاجر",
+    "subCategory": "صفحة هبوط",
+    "description": "صفحة هبوط لقلم السواك، تشرح المنتج وتشجع على الشراء.",
+    "image": "assets/media/works/sewakna-lp2.webp",
+    "website": "https://sewakna.com/pages/lp1304367330/1007223355"
+  },
+  {
     "id": "motion-fashion",
     "name": "فيديو إعلاني لمتجر أزياء",
     "category": "الجرافيك والموشن",
