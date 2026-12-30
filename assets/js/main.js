@@ -197,6 +197,7 @@ const CATEGORY_ORDER = [
   "السيو والظهور في جوجل",
   "التسويق والسوشيال",
   "الجرافيك والموشن",
+  "فيديوهات إعلانية للمتاجر",
 ];
 
 /* روابط مباشرة لكل قسم: ?section=seo */
@@ -205,6 +206,7 @@ const CATEGORY_SLUGS = {
   "السيو والظهور في جوجل": "seo",
   "التسويق والسوشيال": "marketing",
   "الجرافيك والموشن": "design",
+  "فيديوهات إعلانية للمتاجر": "videos",
 };
 
 function getCategories() {
@@ -241,8 +243,14 @@ function getCategoryInfo(category) {
 
     "الجرافيك والموشن": {
       title: "الجرافيك والموشن",
-      description: "بانرات وصور منتجات وفيديوهات موشن",
+      description: "بانرات وصور منتجات",
       icon: "fa-solid fa-palette",
+    },
+
+    "فيديوهات إعلانية للمتاجر": {
+      title: "فيديوهات إعلانية للمتاجر",
+      description: "فيديوهات قصيرة تعرض منتجات المتاجر وتجيب الطلب",
+      icon: "fa-solid fa-circle-play",
     },
   };
 

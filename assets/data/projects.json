@@ -4,7 +4,7 @@
     "name": "آراء عملائنا",
     "category": "تصميم المتاجر",
     "subCategory": "ابدء وكن جزء من النجاح",
-    "description": "أكثر من 1800 طلب مكتمل وأكثر من 900 تقييم ممتاز",
+    "description": "أكثر من 1800 طلب مكتمل وأكثر من 950 تقييم ممتاز",
     "image": "assets/media/works/reviews.webp",
     "website": "https://salla.com/services/providers/35011262"
   },
@@ -40,7 +40,7 @@
     "name": "خام الوطن",
     "category": "تصميم المتاجر",
     "subCategory": "برو CSS ",
-    "description": "متجر للذهب والسبائك بتجربة تسوق سلسة وموثوقة.",
+    "description": "متجر سبائك وذهب لخبير تقييم الذهب د. أحمد بن محسن، شغال بتصميمنا من أكثر من سنة.",
     "image": "assets/media/works/khamksa.webp",
     "website": "assets/media/works/khamksa.mp4"
   },
@@ -184,7 +184,7 @@
     "name": "أكرا للذهب والمجوهرات",
     "category": "تصميم المتاجر",
     "subCategory": "ثيم سيليا ",
-    "description": "متجر أكرا  akraluxury منتجات للذهب والأكسسوارات بتجربة تسوق سلسة وموثوقة.",
+    "description": "متجر ذهب ومجوهرات وإكسسوارات بواجهة أنيقة تبرز القطع وتسهل الشراء.",
     "image": "assets/media/works/akraluxury.webp",
     "website": "assets/media/works/akraluxury.mp4"
   },
@@ -393,7 +393,7 @@
     "name": "أورينتي للذهب",
     "category": "تصميم المتاجر",
     "subCategory": "تصميم متجر",
-    "description": "متجر سبائك ذهب مضمونة ومعتمدة بتجربة شراء موثوقة.",
+    "description": "متجر سبائك ذهب مضمونة ومعتمدة، بواجهة فخمة تناسب تجارة الذهب.",
     "image": "assets/media/works/orienty-gold.webp",
     "website": "assets/media/works/orienty-gold.mp4"
   },
@@ -884,9 +884,89 @@
     "website": "https://sewakna.com/pages/lp1304367330/1007223355"
   },
   {
+    "id": "motion-oud",
+    "name": "إعلان عطر سيطرة من العز للعود",
+    "category": "فيديوهات إعلانية للمتاجر",
+    "subCategory": "إعلان قصصي",
+    "description": "إعلان عطر بقصة كاملة، بصوت وكلام على الشاشة.",
+    "type": "video",
+    "image": "assets/media/works/motion-oud.webp",
+    "website": "assets/media/works/motion-oud.mp4"
+  },
+  {
+    "id": "motion-sandal",
+    "name": "فيديو إعلاني لصندل لومير",
+    "category": "فيديوهات إعلانية للمتاجر",
+    "subCategory": "موشن بالذكاء الاصطناعي",
+    "description": "إعلان صندل رجالي يبين التفاصيل والمشي بإضاءة الغروب.",
+    "type": "video",
+    "image": "assets/media/works/motion-sandal.webp",
+    "website": "assets/media/works/motion-sandal.mp4"
+  },
+  {
+    "id": "motion-loafer",
+    "name": "فيديو إعلاني لحذاء لومير",
+    "category": "فيديوهات إعلانية للمتاجر",
+    "subCategory": "موشن بالذكاء الاصطناعي",
+    "description": "إعلان حذاء رجالي بني داخل قاعة فخمة.",
+    "type": "video",
+    "image": "assets/media/works/motion-loafer.webp",
+    "website": "assets/media/works/motion-loafer.mp4"
+  },
+  {
+    "id": "motion-study-kids",
+    "name": "فيديو إعلاني لمنصة توب مدارس",
+    "category": "فيديوهات إعلانية للمتاجر",
+    "subCategory": "موشن بالذكاء الاصطناعي",
+    "description": "إعلان تعليمي يتابع الطالب من اللعب لين الدراسة.",
+    "type": "video",
+    "image": "assets/media/works/motion-study-kids.webp",
+    "website": "assets/media/works/motion-study-kids.mp4"
+  },
+  {
+    "id": "motion-online-study",
+    "name": "فيديو إعلاني للدراسة أونلاين",
+    "category": "فيديوهات إعلانية للمتاجر",
+    "subCategory": "موشن بالذكاء الاصطناعي",
+    "description": "إعلان قصير لطالب يتابع حصته من البيت.",
+    "type": "video",
+    "image": "assets/media/works/motion-online-study.webp",
+    "website": "assets/media/works/motion-online-study.mp4"
+  },
+  {
+    "id": "motion-toy-delivery",
+    "name": "فيديو إعلاني لتوصيل صندوق الألعاب",
+    "category": "فيديوهات إعلانية للمتاجر",
+    "subCategory": "موشن بالذكاء الاصطناعي",
+    "description": "من وصول الطرد للباب لين فرحة الطفل.",
+    "type": "video",
+    "image": "assets/media/works/motion-toy-delivery.webp",
+    "website": "assets/media/works/motion-toy-delivery.mp4"
+  },
+  {
+    "id": "motion-bike",
+    "name": "فيديو إعلاني لدراجة أطفال",
+    "category": "فيديوهات إعلانية للمتاجر",
+    "subCategory": "موشن بالذكاء الاصطناعي",
+    "description": "بنت تتعلم الدراجة مع أمها في الحديقة.",
+    "type": "video",
+    "image": "assets/media/works/motion-bike.webp",
+    "website": "assets/media/works/motion-bike.mp4"
+  },
+  {
+    "id": "motion-coffee",
+    "name": "فيديو إعلاني لمكينة قهوة",
+    "category": "فيديوهات إعلانية للمتاجر",
+    "subCategory": "موشن بالذكاء الاصطناعي",
+    "description": "من تعبئة الكبسولة لين أول رشفة.",
+    "type": "video",
+    "image": "assets/media/works/motion-coffee.webp",
+    "website": "assets/media/works/motion-coffee.mp4"
+  },
+  {
     "id": "motion-fashion",
     "name": "فيديو إعلاني لمتجر أزياء",
-    "category": "الجرافيك والموشن",
+    "category": "فيديوهات إعلانية للمتاجر",
     "subCategory": "موشن بالذكاء الاصطناعي",
     "description": "فيديو قصير للسوشيال بلقطات سينمائية وشخصيات محتشمة.",
     "type": "video",
@@ -896,7 +976,7 @@
   {
     "id": "motion-toys",
     "name": "فيديو إعلاني لصندوق الألعاب",
-    "category": "الجرافيك والموشن",
+    "category": "فيديوهات إعلانية للمتاجر",
     "subCategory": "موشن بالذكاء الاصطناعي",
     "description": "إعلان قصير لمتجر ألعاب أطفال بمشاهد عائلية.",
     "type": "video",
@@ -906,7 +986,7 @@
   {
     "id": "motion-lumier",
     "name": "فيديو إعلاني لمتجر لومير",
-    "category": "الجرافيك والموشن",
+    "category": "فيديوهات إعلانية للمتاجر",
     "subCategory": "موشن بالذكاء الاصطناعي",
     "description": "إعلان أحذية رجالية بلقطات فخمة.",
     "type": "video",
@@ -916,7 +996,7 @@
   {
     "id": "motion-alanoud",
     "name": "فيديو إعلاني لتمور العنود",
-    "category": "الجرافيك والموشن",
+    "category": "فيديوهات إعلانية للمتاجر",
     "subCategory": "موشن بالذكاء الاصطناعي",
     "description": "إعلان تمور بلقطات قريبة تبين جودة المنتج.",
     "type": "video",
@@ -926,7 +1006,7 @@
   {
     "id": "motion-toy-car",
     "name": "فيديو إعلاني لألعاب الأطفال",
-    "category": "الجرافيك والموشن",
+    "category": "فيديوهات إعلانية للمتاجر",
     "subCategory": "موشن بالذكاء الاصطناعي",
     "description": "إعلان سيارات ألعاب للأطفال بمشهد خارجي.",
     "type": "video",
