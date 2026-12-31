@@ -894,6 +894,36 @@
     "website": "assets/media/works/motion-oud.mp4"
   },
   {
+    "id": "motion-oud-2",
+    "name": "إعلان عطر سيطرة: حكاية المصعد من العز للعود",
+    "category": "فيديوهات إعلانية للمتاجر",
+    "subCategory": "إعلان قصصي",
+    "description": "إعلان عطر بقصة كاملة، بصوت وكلام على الشاشة.",
+    "type": "video",
+    "image": "assets/media/works/motion-oud-2.webp",
+    "website": "assets/media/works/motion-oud-2.mp4"
+  },
+  {
+    "id": "motion-oud-3",
+    "name": "إعلان عطر سيطرة: ليلة المناسبة من العز للعود",
+    "category": "فيديوهات إعلانية للمتاجر",
+    "subCategory": "إعلان قصصي",
+    "description": "إعلان عطر بقصة كاملة، بصوت وكلام على الشاشة.",
+    "type": "video",
+    "image": "assets/media/works/motion-oud-3.webp",
+    "website": "assets/media/works/motion-oud-3.mp4"
+  },
+  {
+    "id": "motion-oud-4",
+    "name": "إعلان عطر سيطرة: مشوار الليل من العز للعود",
+    "category": "فيديوهات إعلانية للمتاجر",
+    "subCategory": "إعلان قصصي",
+    "description": "إعلان عطر بقصة كاملة، بصوت وكلام على الشاشة.",
+    "type": "video",
+    "image": "assets/media/works/motion-oud-4.webp",
+    "website": "assets/media/works/motion-oud-4.mp4"
+  },
+  {
     "id": "motion-sandal",
     "name": "فيديو إعلاني لصندل لومير",
     "category": "فيديوهات إعلانية للمتاجر",
